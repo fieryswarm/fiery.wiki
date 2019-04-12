@@ -1,0 +1,6 @@
+| Device     | Model   | Link                                                                                                                                                |
+|------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| Chassis    |         | [Amazon](https://www.amazon.com/gp/product/B07D2CZ7QF/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)                                             |
+| ESC        |         | [Amazon](https://www.amazon.com/gp/product/B078TFLD7Q/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)                                             |
+| Ultrasonic | HC-SRO4 | [Adafruit](https://www.adafruit.com/product/4007?gclid=CjwKCAjwy7vlBRACEiwAZvdx9uQZmotdEl5Bi8Fhx9dAQBZfceKAZeiIALcwRhGTKjm4J7EIHyV7dxoCRh4QAvD_BwE) |
+| ESP32      |         | [Amazon](https://www.amazon.com/gp/product/B0718T232Z/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)                                             |
