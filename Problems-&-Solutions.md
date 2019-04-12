@@ -1,5 +1,3 @@
-## Common Problems & Solutions:
-
 Ensure the Arduino IDE connected to the same port the ESP32 is connected to. This is likely to be `/dev/ttyUSB0` or `/dev/ttyUSB1`
 
 Ensure the Arduino IDE is using a good board profile. `ESP32vn IoT Uno` and `DOIT ESP32 DEVKIT V1` have been found to work well.
