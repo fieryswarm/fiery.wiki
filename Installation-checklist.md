@@ -1,9 +1,5 @@
 Arduino
 
-Pyserial
+Pyserial: `pip install pyserial`
 
-  `pip install pyserial`
-
-ESPTool
-
-  `pip install esptool`
+ESPTool: `pip install esptool`
